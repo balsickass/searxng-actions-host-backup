@@ -1,8 +1,8 @@
 # 🌐 Live SearXNG URL
 
-👉 **[https://every-ducks-trade.loca.lt](https://every-ducks-trade.loca.lt)**
+👉 **[https://ninety-windows-rescue.loca.lt](https://ninety-windows-rescue.loca.lt)**
 
-- **Started:** 2026-11-30 01:47:49 UTC
+- **Started:** 2026-11-30 16:34:34 UTC
 - **Shift:** 270 mins
 - **Self-test:** FAILED: name 'json' is not defined
-- **JSON test:** https://every-ducks-trade.loca.lt/search?q=hello&format=json
+- **JSON test:** https://ninety-windows-rescue.loca.lt/search?q=hello&format=json
