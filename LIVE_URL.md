@@ -1,8 +1,8 @@
 # 🌐 Live SearXNG URL
 
-👉 **[https://mighty-rockets-teach.loca.lt](https://mighty-rockets-teach.loca.lt)**
+👉 **[https://every-ducks-trade.loca.lt](https://every-ducks-trade.loca.lt)**
 
-- **Started:** 2026-11-29 18:31:06 UTC
+- **Started:** 2026-11-30 01:47:49 UTC
 - **Shift:** 270 mins
 - **Self-test:** FAILED: name 'json' is not defined
-- **JSON test:** https://mighty-rockets-teach.loca.lt/search?q=hello&format=json
+- **JSON test:** https://every-ducks-trade.loca.lt/search?q=hello&format=json
