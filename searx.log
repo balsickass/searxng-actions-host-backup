@@ -1,14 +1,15 @@
-2026-12-04 18:43:53,427 ERROR:searx.engines: (PID 2297) ahmia: can't register engine (loading engine failed)
-2026-12-04 18:43:53,435 ERROR:searx.engines.wikipedia: wikipedia engine requires general.contact_url (SEARXNG_CONTACT_URL)
-2026-12-04 18:43:53,435 ERROR:searx.engines: (PID 2297) wikipedia: engine setup was not successful
-2026-12-04 18:43:53,435 ERROR:searx.engines: (PID 2297) wikipedia: can't register engine (loading engine failed)
-2026-12-04 18:43:53,464 ERROR:searx.engines.wikidata: wikidata engine requires general.contact_url (SEARXNG_CONTACT_URL)
-2026-12-04 18:43:53,464 ERROR:searx.engines: (PID 2297) wikidata: engine setup was not successful
-2026-12-04 18:43:53,464 ERROR:searx.engines: (PID 2297) wikidata: can't register engine (loading engine failed)
-2026-12-04 18:43:53,526 ERROR:searx.engines.openstreetmap: OSM engine requires general.contact_url (SEARXNG_CONTACT_URL)
-2026-12-04 18:43:53,526 ERROR:searx.engines: (PID 2297) openstreetmap: engine setup was not successful
-2026-12-04 18:43:53,526 ERROR:searx.engines: (PID 2297) openstreetmap: can't register engine (loading engine failed)
-2026-12-04 18:43:53,558 ERROR:searx.engines: (PID 2297) torch: can't register engine (loading engine failed)
-2026-12-04 18:43:53,609 INFO:waitress: Serving on http://127.0.0.1:8888
-2026-12-04 18:43:58,579 ERROR:searx.botdetection: X-Forwarded-For nor X-Real-IP header is set!
-2026-12-04 18:43:58,754 WARNING:searx.engines.duckduckgo: ErrorContext('searx/engines/duckduckgo.py', 471, 'raise SearxEngineCaptchaException(suspended_time=0, message=f"CAPTCHA ({params[\'data\'].get(\'kl\')})")', 'searx.exceptions.SearxEngineCaptchaException', None, ('CAPTCHA (wt-wt) (suspended_time=0)',)) False
+2026-12-05 02:15:32,381 ERROR:searx.engines: (PID 2283) ahmia: can't register engine (loading engine failed)
+2026-12-05 02:15:32,388 ERROR:searx.engines.wikipedia: wikipedia engine requires general.contact_url (SEARXNG_CONTACT_URL)
+2026-12-05 02:15:32,388 ERROR:searx.engines: (PID 2283) wikipedia: engine setup was not successful
+2026-12-05 02:15:32,388 ERROR:searx.engines: (PID 2283) wikipedia: can't register engine (loading engine failed)
+2026-12-05 02:15:32,410 ERROR:searx.engines.wikidata: wikidata engine requires general.contact_url (SEARXNG_CONTACT_URL)
+2026-12-05 02:15:32,410 ERROR:searx.engines: (PID 2283) wikidata: engine setup was not successful
+2026-12-05 02:15:32,410 ERROR:searx.engines: (PID 2283) wikidata: can't register engine (loading engine failed)
+2026-12-05 02:15:32,458 ERROR:searx.engines.openstreetmap: OSM engine requires general.contact_url (SEARXNG_CONTACT_URL)
+2026-12-05 02:15:32,458 ERROR:searx.engines: (PID 2283) openstreetmap: engine setup was not successful
+2026-12-05 02:15:32,458 ERROR:searx.engines: (PID 2283) openstreetmap: can't register engine (loading engine failed)
+2026-12-05 02:15:32,483 ERROR:searx.engines: (PID 2283) torch: can't register engine (loading engine failed)
+2026-12-05 02:15:32,522 INFO:waitress: Serving on http://127.0.0.1:8888
+2026-12-05 02:15:37,680 ERROR:searx.botdetection: X-Forwarded-For nor X-Real-IP header is set!
+2026-12-05 02:15:37,903 WARNING:searx.engines.duckduckgo: ErrorContext('searx/engines/duckduckgo.py', 471, 'raise SearxEngineCaptchaException(suspended_time=0, message=f"CAPTCHA ({params[\'data\'].get(\'kl\')})")', 'searx.exceptions.SearxEngineCaptchaException', None, ('CAPTCHA (wt-wt) (suspended_time=0)',)) False
+2026-12-05 02:15:38,158 WARNING:searx.engines.google cse: ErrorContext('searx/engines/google_cse.py', 143, 'raise SearxEngineTooManyRequestsException(message=f"google cse: {message}")', 'searx.exceptions.SearxEngineTooManyRequestsException', None, ('google cse: Our systems have detected unusual traffic from your network. (suspended_time=180)',)) False
