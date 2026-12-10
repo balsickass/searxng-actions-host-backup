@@ -1,8 +1,8 @@
 # 🌐 Live SearXNG URL
 
-👉 **[https://giant-files-bow.loca.lt](https://giant-files-bow.loca.lt)**
+👉 **[https://seven-parks-flow.loca.lt](https://seven-parks-flow.loca.lt)**
 
-- **Started:** 2026-12-09 09:43:33 UTC
+- **Started:** 2026-12-10 00:36:14 UTC
 - **Shift:** 270 mins
 - **Self-test:** FAILED: name 'json' is not defined
-- **JSON test:** https://giant-files-bow.loca.lt/search?q=hello&format=json
+- **JSON test:** https://seven-parks-flow.loca.lt/search?q=hello&format=json
