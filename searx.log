@@ -1,15 +1,15 @@
-2026-12-12 07:23:52,696 ERROR:searx.engines: (PID 2310) ahmia: can't register engine (loading engine failed)
-2026-12-12 07:23:52,704 ERROR:searx.engines.wikipedia: wikipedia engine requires general.contact_url (SEARXNG_CONTACT_URL)
-2026-12-12 07:23:52,704 ERROR:searx.engines: (PID 2310) wikipedia: engine setup was not successful
-2026-12-12 07:23:52,704 ERROR:searx.engines: (PID 2310) wikipedia: can't register engine (loading engine failed)
-2026-12-12 07:23:52,732 ERROR:searx.engines.wikidata: wikidata engine requires general.contact_url (SEARXNG_CONTACT_URL)
-2026-12-12 07:23:52,732 ERROR:searx.engines: (PID 2310) wikidata: engine setup was not successful
-2026-12-12 07:23:52,732 ERROR:searx.engines: (PID 2310) wikidata: can't register engine (loading engine failed)
-2026-12-12 07:23:52,793 ERROR:searx.engines.openstreetmap: OSM engine requires general.contact_url (SEARXNG_CONTACT_URL)
-2026-12-12 07:23:52,793 ERROR:searx.engines: (PID 2310) openstreetmap: engine setup was not successful
-2026-12-12 07:23:52,793 ERROR:searx.engines: (PID 2310) openstreetmap: can't register engine (loading engine failed)
-2026-12-12 07:23:52,826 ERROR:searx.engines: (PID 2310) torch: can't register engine (loading engine failed)
-2026-12-12 07:23:52,877 INFO:waitress: Serving on http://127.0.0.1:8888
-2026-12-12 07:23:57,514 ERROR:searx.botdetection: X-Forwarded-For nor X-Real-IP header is set!
-2026-12-12 07:23:58,099 WARNING:searx.network.duckduckgo: HTTP Request failed: POST https://html.duckduckgo.com/html/
-2026-12-12 07:23:58,141 WARNING:searx.engines.duckduckgo: ErrorContext('searx/search/processors/online.py', 210, 'response = req(params["url"], **request_args)  # pyright: ignore[reportArgumentType]', 'searx.exceptions.SearxEngineAccessDeniedException', None, ('HTTP error 403 (suspended_time=180)',)) False
+2026-12-13 01:48:13,583 ERROR:searx.engines: (PID 2531) ahmia: can't register engine (loading engine failed)
+2026-12-13 01:48:13,593 ERROR:searx.engines.wikipedia: wikipedia engine requires general.contact_url (SEARXNG_CONTACT_URL)
+2026-12-13 01:48:13,594 ERROR:searx.engines: (PID 2531) wikipedia: engine setup was not successful
+2026-12-13 01:48:13,594 ERROR:searx.engines: (PID 2531) wikipedia: can't register engine (loading engine failed)
+2026-12-13 01:48:13,633 ERROR:searx.engines.wikidata: wikidata engine requires general.contact_url (SEARXNG_CONTACT_URL)
+2026-12-13 01:48:13,633 ERROR:searx.engines: (PID 2531) wikidata: engine setup was not successful
+2026-12-13 01:48:13,633 ERROR:searx.engines: (PID 2531) wikidata: can't register engine (loading engine failed)
+2026-12-13 01:48:13,710 ERROR:searx.engines.openstreetmap: OSM engine requires general.contact_url (SEARXNG_CONTACT_URL)
+2026-12-13 01:48:13,710 ERROR:searx.engines: (PID 2531) openstreetmap: engine setup was not successful
+2026-12-13 01:48:13,710 ERROR:searx.engines: (PID 2531) openstreetmap: can't register engine (loading engine failed)
+2026-12-13 01:48:13,750 ERROR:searx.engines: (PID 2531) torch: can't register engine (loading engine failed)
+2026-12-13 01:48:13,812 INFO:waitress: Serving on http://127.0.0.1:8888
+2026-12-13 01:48:18,481 ERROR:searx.botdetection: X-Forwarded-For nor X-Real-IP header is set!
+2026-12-13 01:48:19,083 WARNING:searx.network.duckduckgo: HTTP Request failed: POST https://html.duckduckgo.com/html/
+2026-12-13 01:48:19,116 WARNING:searx.engines.duckduckgo: ErrorContext('searx/search/processors/online.py', 210, 'response = req(params["url"], **request_args)  # pyright: ignore[reportArgumentType]', 'searx.exceptions.SearxEngineAccessDeniedException', None, ('HTTP error 403 (suspended_time=180)',)) False
