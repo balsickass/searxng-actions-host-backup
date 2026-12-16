@@ -1,8 +1,8 @@
 # 🌐 Live SearXNG URL
 
-👉 **[https://pink-laws-boil.loca.lt](https://pink-laws-boil.loca.lt)**
+👉 **[https://mighty-paths-find.loca.lt](https://mighty-paths-find.loca.lt)**
 
-- **Started:** 2026-12-15 07:20:36 UTC
+- **Started:** 2026-12-16 04:39:15 UTC
 - **Shift:** 270 mins
 - **Self-test:** FAILED: name 'json' is not defined
-- **JSON test:** https://pink-laws-boil.loca.lt/search?q=hello&format=json
+- **JSON test:** https://mighty-paths-find.loca.lt/search?q=hello&format=json
