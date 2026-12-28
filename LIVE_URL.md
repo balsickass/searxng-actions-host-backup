@@ -1,8 +1,8 @@
 # 🌐 Live SearXNG URL
 
-👉 **[https://young-goats-laugh-6dtz.loca.lt](https://young-goats-laugh-6dtz.loca.lt)**
+👉 **[https://busy-beers-retire-d3j2.loca.lt](https://busy-beers-retire-d3j2.loca.lt)**
 
-- **Started:** 2026-12-28 04:51:06 UTC
+- **Started:** 2026-12-28 13:55:13 UTC
 - **Shift:** 270 mins
 - **Self-test:** FAILED: name 'json' is not defined
-- **JSON test:** https://young-goats-laugh-6dtz.loca.lt/search?q=hello&format=json
+- **JSON test:** https://busy-beers-retire-d3j2.loca.lt/search?q=hello&format=json
