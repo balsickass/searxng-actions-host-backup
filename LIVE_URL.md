@@ -1,8 +1,8 @@
 # 🌐 Live SearXNG URL
 
-👉 **[https://true-queens-repair-f755.loca.lt](https://true-queens-repair-f755.loca.lt)**
+👉 **[https://spotty-times-move-hc9j.loca.lt](https://spotty-times-move-hc9j.loca.lt)**
 
-- **Started:** 2026-12-29 00:04:02 UTC
+- **Started:** 2026-12-29 13:18:30 UTC
 - **Shift:** 270 mins
 - **Self-test:** FAILED: name 'json' is not defined
-- **JSON test:** https://true-queens-repair-f755.loca.lt/search?q=hello&format=json
+- **JSON test:** https://spotty-times-move-hc9j.loca.lt/search?q=hello&format=json
