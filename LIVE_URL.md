@@ -1,8 +1,8 @@
 # 🌐 Live SearXNG URL
 
-👉 **[https://petite-months-tell-2vkx.loca.lt](https://petite-months-tell-2vkx.loca.lt)**
+👉 **[https://late-cats-peel-jr37.loca.lt](https://late-cats-peel-jr37.loca.lt)**
 
-- **Started:** 2027-01-01 21:35:14 UTC
+- **Started:** 2027-01-02 04:53:58 UTC
 - **Shift:** 270 mins
 - **Self-test:** FAILED: name 'json' is not defined
-- **JSON test:** https://petite-months-tell-2vkx.loca.lt/search?q=hello&format=json
+- **JSON test:** https://late-cats-peel-jr37.loca.lt/search?q=hello&format=json
