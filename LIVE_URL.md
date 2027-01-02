@@ -1,8 +1,8 @@
 # 🌐 Live SearXNG URL
 
-👉 **[https://late-cats-peel-jr37.loca.lt](https://late-cats-peel-jr37.loca.lt)**
+👉 **[https://fair-baths-sing-v28n.loca.lt](https://fair-baths-sing-v28n.loca.lt)**
 
-- **Started:** 2027-01-02 04:53:58 UTC
+- **Started:** 2027-01-02 11:57:37 UTC
 - **Shift:** 270 mins
 - **Self-test:** FAILED: name 'json' is not defined
-- **JSON test:** https://late-cats-peel-jr37.loca.lt/search?q=hello&format=json
+- **JSON test:** https://fair-baths-sing-v28n.loca.lt/search?q=hello&format=json
